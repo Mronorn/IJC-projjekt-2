@@ -1,5 +1,12 @@
+// Martin Petera
+// xpeterm01
+// FIT VUT
+// 17.04. 2026
+// priklad b)
+// Prekladač: gcc 13.3.0
+
 #include "htab_structure.h"
 
-size_t htab_size(const htab_t *t){
+size_t htab_size(const htab_t *t) {
     return t->size;
 }
